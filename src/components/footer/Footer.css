@@ -1,30 +1,25 @@
-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100vh;
-}
-
-footer{
+/* -----------RODAPÉ------------- */
+footer {
     background-color: #D7DFCC;
-    height: 10%;
+    height: 120px;
     display: flex;
+    align-items: center;
 }
 
-.logo_footer{
+.logo_footer {
     width: 350px;
     height: 100px;
     object-fit: cover;
     object-position: center;
 }
 
-.conteudo_footer{
+.conteudo_footer {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.footer_rodape{
+.footer_rodape {
     width: 95%;
     max-width: 1300px;
     margin: 0 auto;
@@ -33,24 +28,24 @@ footer{
     align-items: center;
 }
 
-.redes_sociais ul{
+.redes_sociais ul {
     display: flex;
     justify-content: space-around;
     gap: 15px;
 }
 
-.redes_sociais svg{
+.redes_sociais svg {
     color: #C79E53;
     width: 50px;
     transition-duration: 0.3s;
 }
 
-.redes_sociais svg:hover{
+.redes_sociais svg:hover {
     color: #C79E53;
     width: 70px;
 }
 
-footer p{
+footer p {
     font-family: var(--font-secundaria);
-    color:#454138;
+    color: #454138;
 }

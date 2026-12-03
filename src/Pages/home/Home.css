@@ -30,7 +30,7 @@ body{
     background-image: linear-gradient(to right, 
     rgba(0, 0, 0, 0.75) 0%, 
     rgba(0, 0, 0, 0.3) 50%, 
-    rgba(0, 0, 0, 0.05) 100%), url(../../assets/img/Banner.png);
+    rgba(0, 0, 0, 0.05) 100%), url(../../assets/img/fundo.jpg);
     background-size: cover;       /* Faz a imagem cobrir toda a área sem distorcer */
     background-position: center;  /* Mantém o centro da imagem sempre visível */
     background-repeat: no-repeat; /* Impede que a imagem fique se repetindo */

@@ -1,0 +1,731 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+::selection {
+  background-color: #B86B4B;
+  color: #ffffff;
+}
+
+
+:root {
+    background-color: #F5EFE7;
+    --font-primaria: "Newsreader";
+    --font-secundaria: "DM Sans";
+}
+
+
+/* CORREÇÃO: antes o :root definia color #fff e todo o texto herdava branco */
+body{
+    background-color: #F5EFE7;
+    color: #454138;
+    font-family: var(--font-secundaria);
+}
+
+
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 1px;
+    overflow: hidden;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ---------------CABEÇARIO-------------- */
+header {
+    background-color: #D7DFCC;
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+
+.logo img {
+    width: 350px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.container{
+    width: 95%;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Header: busca no centro, logo e ícone centralizados em cada lado */
+header .container{
+    width: 100%;
+    max-width: none;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    justify-items: center;
+}
+
+
+/* Barra de pesquisa */
+.busca{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 270px;
+    padding: 6px 2px;
+    border-bottom: 1px solid #454138;
+    transition: border-color 0.3s;
+}
+
+
+.busca:focus-within{
+    border-bottom-color: #C79E53;
+}
+
+
+.busca svg{
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: #454138;
+}
+
+
+.busca input{
+    flex: 1;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: var(--font-secundaria);
+    font-size: 18px;
+    color: #454138;
+}
+
+
+.busca input::placeholder{
+    color: #454138;
+    opacity: 0.6;
+}
+
+
+/* Ícone de bowls (no lugar do "Início") */
+.icone_xicara{
+    display: flex;
+    align-items: center;
+}
+
+
+.icone_xicara svg{
+    width: 40px;
+    height: 40px;
+    color: #454138;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+
+.icone_xicara a:hover svg{
+    color: #B86B4B;
+}
+
+
+/* -------------BANNER------------ */
+.home_banner{
+    background-image: linear-gradient(to right, 
+    rgba(0, 0, 0, 0.75) 0%, 
+    rgba(0, 0, 0, 0.3) 50%, 
+    rgba(0, 0, 0, 0.05) 100%), url(../Imagens/Banner.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 80vh;
+    margin-bottom: 200px;
+}
+
+
+.banner_container{
+    max-width: 1300px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 120px 0 0 0;
+}    
+
+
+.box_texto{
+    max-width: 600px;
+}
+
+
+.span1{
+    font-family: var(--font-secundaria);
+    font-size: 22px;
+    margin-bottom: 20px;
+    display: inline-block;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+
+.span2{
+    display: inline-block;
+    margin-bottom: 20px;
+    font-family: var(--font-primaria);
+    font-weight: 500;
+    font-size: 36px;
+    color: #E5C271;
+    letter-spacing: 2px;
+}
+
+
+.box_texto p{
+    margin-bottom: 40px;
+    font-family: var(--font-secundaria);
+    font-size: 20px;
+    color: #F5F5F5;
+    font-style: italic;
+}
+
+
+.box_texto a{
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 3px;
+    font-family: var(--font-secundaria);
+    transition: color 0.3s;
+}
+
+
+.botao:hover a{
+    color: #C79E53;
+}
+
+
+.botao{
+    background-color: #C79E53;
+    border-radius: 5px;
+    padding: 15px 30px;
+    width: 120px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s; 
+    border: 2px solid transparent;
+}
+
+
+.botao:hover {
+  background-color: #F5F5F5;
+  border-color: #C79E53;
+}
+
+
+/* ------------CATEGORIAS----------- */
+.categorias_container{
+    max-width: 1300px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+
+.categorias{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 300px;
+}
+
+
+.cor{
+    background-color: #F5F5F5;
+    border-radius: 200px;
+    margin-bottom: 20px;
+    transition-duration: 0.5s;
+    box-shadow: inset 0 0 0 0 #D7DFCC;
+}
+
+
+.cor:hover{
+    box-shadow: inset 0 0 0 100px #D7DFCC;
+}
+
+
+h3{
+    font-family: var(--font-secundaria);
+    font-size: 26px;
+    color: #B86B4B;
+    font-weight: 400;
+    transition-duration: 0.3s;
+}
+
+
+h3:hover{
+    font-weight: 600;
+}
+
+
+/* ------------HISTÓRIA----------- */
+hr{
+    background-color: #E5C271;
+    border: none;
+    height: 1px;
+    width: 150px;
+}
+
+
+h2{
+    font-size: 40px;
+    font-family: var(--font-primaria);
+    font-weight: 600;
+    color: #454138;
+    text-transform: uppercase;
+}
+
+
+.titulo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    flex-direction: column;
+    margin-bottom: 130px;
+}
+
+
+.linha{
+    display: flex;
+    align-items: center;
+}
+
+
+.conteudo{
+    margin: 0 auto;
+    width: 95%;
+    max-width: 900px;
+    margin-bottom: 200px;
+}
+
+
+.texto1{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+
+.texto2{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.paragrafo1,
+.paragrafo2{
+    max-width: 490px;
+    font-family: var(--font-secundaria);
+    font-size: 18px;
+}
+
+
+.imagem1 img,
+.imagem2 img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* ==========================================================
+   CADASTRO E LISTA DE PRODUTOS
+   ========================================================== */
+
+
+main{
+    width: 100%;
+}
+
+
+.login,
+.lista_produtos{
+    padding: 100px 0 40px;
+}
+
+
+/* ---------- Título do cadastro ---------- */
+.cad_container,
+.box_h2,
+.linha,
+.linha2{
+    display: flex;
+    justify-content: center;
+}
+
+
+.box_h2{
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.cad_container h2,
+.box_lista h2{
+    text-align: center;
+    margin-bottom: 0;
+    line-height: 1.1;
+}
+
+
+.linha2{
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+/* ---------- Formulário ---------- */
+form{
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.inputs_forms{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+.form_coluna1,
+.linha_form,
+.lf_coluna{
+    width: 100%;
+}
+
+
+.lf_coluna{
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Categorias à esquerda, imagem à direita */
+.juncao{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+}
+
+
+.input_cat{
+    flex: 0 0 62%;
+    width: 62%;
+}
+
+
+.linha_form:not(.juncao) .input_cat{
+    flex: 1;
+    width: 100%;
+}
+
+
+.inputs_img{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+/* Texto "IMAGEM" criado só por CSS (sem mexer no HTML) */
+.inputs_img::before{
+    content: "IMAGEM";
+    font-family: var(--font-secundaria);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #454138;
+}
+
+
+.inputs_img label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 22px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+
+/* Ícone na orientação original (apontando para baixo) */
+.inputs_img svg{
+    width: 16px;
+    height: 16px;
+    display: block;
+    transform: rotate(0deg);
+}
+
+
+.inputs_img input[type="file"]{
+    display: none;
+}
+
+
+label{
+    font-family: var(--font-secundaria);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #454138;
+}
+
+
+form input[type="text"]{
+    width: 100%;
+    margin-top: 6px;
+    padding: 6px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    border-radius: 0;
+    outline: none;
+    font-family: var(--font-primaria);
+    font-size: 13px;
+    color: #454138;
+    transition: border-color 0.3s;
+}
+
+
+form input[type="text"]::placeholder{
+    color: #454138;
+    opacity: 0.55;
+}
+
+
+form input[type="text"]:focus{
+    border-bottom-color: #C79E53;
+}
+
+
+/* Descrição curta e longa: texto multilinha, igual ao exemplo */
+form textarea{
+    display: block;
+    width: 100%;
+    height: auto;
+    field-sizing: content;
+    overflow: hidden;
+    margin-top: 6px;
+    padding: 6px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    border-radius: 0;
+    outline: none;
+    resize: none;
+    font-family: var(--font-primaria);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #454138;
+    transition: border-color 0.3s;
+}
+
+
+form textarea::placeholder{
+    color: #454138;
+    opacity: 0.55;
+}
+
+
+form textarea:focus{
+    border-bottom-color: #C79E53;
+}
+
+
+/* Botão igual ao botão ORÇAMENTO do banner */
+form input[type="button"]{
+    margin-top: 70px;
+    padding: 15px 30px;
+    background-color: #C79E53;
+    color: #fff;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-family: var(--font-secundaria);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+
+form input[type="button"]:hover{
+    background-color: #F5F5F5;
+    border-color: #C79E53;
+    color: #C79E53;
+}
+
+
+/* ---------- Lista ---------- */
+.lista_container{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+table{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+
+th,
+td{
+    padding: 6px 4px;
+    text-align: left;
+    vertical-align: middle;
+    font-family: var(--font-secundaria);
+    color: #454138;
+}
+
+
+th{
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: #000;
+    border-bottom: 1px solid #000;
+}
+
+
+td{
+    font-size: 14px;
+    color: #9a9a9a;
+    border-bottom: 1px solid #000;
+}
+
+
+th:last-child,
+td:last-child{
+    width: 80px;
+    text-align: center;
+}
+
+
+td svg{
+    width: 26px;
+    height: 26px;
+    fill: #C8102E;
+    cursor: pointer;
+    transition: fill 0.3s;
+}
+
+
+td svg:hover{
+    fill: #8f0a20;
+}
+
+
+/* -----------RODAPÉ------------- */
+footer{
+    background-color: #D7DFCC;
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+
+.logo_footer{
+    width: 350px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.conteudo_footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.footer_rodape{
+    width: 95%;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.redes_sociais ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+
+.redes_sociais svg{
+    color: #C79E53;
+    width: 50px;
+    transition-duration: 0.3s;
+}
+
+
+.redes_sociais svg:hover{
+    color: #C79E53;
+    width: 70px;
+}
+
+
+footer p{
+    font-family: var(--font-secundaria);
+    color: #454138;
+}
+
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1000px){
+    header .container{ display: flex; }
+}
+
+
+@media (max-width: 700px){
+    h2{ font-size: 30px; }
+    header .container{ gap: 20px; flex-wrap: wrap; }
+    .busca{ width: 140px; }
+    .busca input{ font-size: 14px; }
+    th, td{ padding: 6px 3px; font-size: 11px; }
+    .juncao{ flex-wrap: wrap; }
+    th:last-child, td:last-child{ width: 50px; }
+    .footer_rodape{ flex-direction: column; gap: 10px; }
+    footer{ height: auto; padding: 20px 0; }
+}
