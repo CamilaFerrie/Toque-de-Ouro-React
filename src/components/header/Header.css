@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+::selection {
+    background-color: #B86B4B;
+    color: #ffffff;
+}
+
+
+:root {
+    --font-primaria: "Newsreader";
+    --font-secundaria: "DM Sans";
+}
+
+
+
+/* ---------------CABEÇARIO-------------- */
+header {
+    background-color: #D7DFCC;
+    height: 120px;
+    display: flex;
+    align-items: center;
+}
+
+
+.logo img {
+    width: 350px;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.container{
+    width: 95%;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Header: busca no centro, logo e ícone centralizados em cada lado */
+header .container{
+    width: 100%;
+    max-width: none;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    justify-items: center;
+}
+
+
+/* Barra de pesquisa */
+.busca{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 270px;
+    padding: 6px 2px;
+    border-bottom: 1px solid #454138;
+    transition: border-color 0.3s;
+}
+
+
+.busca:focus-within{
+    border-bottom-color: #C79E53;
+}
+
+
+.busca svg{
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    color: #454138;
+}
+
+
+.busca button{
+    flex: 1;
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: var(--font-secundaria);
+    font-size: 18px;
+    color: #454138;
+}
+
+
+.busca button::placeholder{
+    color: #454138;
+    opacity: 0.6;
+}
+
+
+/* Ícone de bowls (no lugar do "Início") */
+.icone_xicara{
+    display: flex;
+    align-items: center;
+}
+
+
+.icone_xicara svg{
+    width: 40px;
+    height: 40px;
+    color: #454138;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+
+.icone_xicara a:hover svg{
+    color: #B86B4B;
+}
+
