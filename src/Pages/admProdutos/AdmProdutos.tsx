@@ -3,8 +3,8 @@ import ModalButton from '../../components/modalButton/ModalButton';
 import { useEffect, useState, type FormEvent } from 'react';
 import type { Produto, ProdutoRequest } from '../../types/Produto';
 import type { Categoria } from '../../types/Categoria';
-import produtoService from '../../services/produtoService';
 import categoriaService from '../../services/categoriaService'; 
+import produtoService from '../../services/produtoService';
 
 const formularioVazio: ProdutoRequest = {
     nome: '',
@@ -13,7 +13,8 @@ const formularioVazio: ProdutoRequest = {
     ativo: true,
     imagem: '',
     categoriaIds: [],
-    number: ''
+    number: '',
+    preco: 0
 }
 
 function AdmProdutos() {
@@ -47,7 +48,7 @@ function AdmProdutos() {
             categoriaIds: atual.categoriaIds.includes(id)
             ? atual.categoriaIds.filter(valor => valor !== id) 
             : [...atual.categoriaIds, id]
-        })
+        }))
     }
 
     function limpararFormulario(){
@@ -97,7 +98,7 @@ function AdmProdutos() {
         if(!excluindo) return;
         try{
             await produtoService.excluir(excluindo.id);
-            setProdutos(anteriores => anteriores.filter(item => item.id !== excluindo.))
+            setProdutos(anteriores => anteriores.filter(item => item.id !== excluindo.id))
             if (editandoId === excluindo.id) limpararFormulario();
             setMensagem("Produto excluído.");
             setErro(""); 
@@ -115,7 +116,7 @@ function AdmProdutos() {
         setErroAtivo("");
         setMensagemAtivo("");
         try{
-            const atualizado = await produtoService.alterarAtivo(id, {...dados, ativo:!dados.ativo});
+            const atualizado = await produtoService.atualizar(id, {...dados, ativo:!dados.ativo});
             setProdutos(anteriores => anteriores.map(item => item.id === id ? atualizado : item));
             setMensagemAtivo(`Produto ${atualizado.ativo ? 'ativado' : 'desativado'}`);
         }catch{
@@ -129,7 +130,7 @@ function AdmProdutos() {
     return (
         <>
             <main>
-                <section className="login">
+                <section className="cadastro">
 
 
                     <div className="cad_container">
@@ -177,7 +178,6 @@ function AdmProdutos() {
                                     <input placeholder="Ex: Vasos, Decorações, Casa" type="text" name="categorias" id="categorias" />
                                 </div>
                                 <div className="inputs_img">
-                                    <span>IMAGEM</span>
                                     <label htmlFor="imagem">
                                         <svg width="50px" height="100px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <g id="Interface / Download">
@@ -210,15 +210,7 @@ function AdmProdutos() {
                                     />
                                 </div>
                             </div>
-                            <div className="input_ativo lf_coluna">
-                                <label htmlFor="ativo">ATIVO</label>
-                                <input
-                                    type="checkbox"
-                                    id="produto-ativo"
-                                    checked={formulario.ativo}
-                                    onChange={evento => setFormulario({...formulario, ativo: evento.target.checked})}
-                                />
-                            </div>
+                            
                              
 
                             <div className="linha_form lf_linha">
@@ -273,7 +265,7 @@ function AdmProdutos() {
                                 {produtos.map(produto => 
                                 <tr key={produto.id}>
                                     <td data-cell="NOME">{produto.nome}</td>
-                                    <td data-cell="CATEGORIAS">{produto.categorias?.map(id => categorias.find(categoria => categoria.id === id)?.nome ?? id).join(', ')}</td>
+                                    <td data-cell="CATEGORIAS">{produto.categoriaIds?.map(id => categorias.find(categoria => categoria.id === id)?.nome ?? id).join(', ')}</td>
                                     <td data-cell="DESCRIÇÃO">{produto.descricaoCurta}</td>
                                     <td data-cell="DELETAR">
                                         <button onClick={() => setExcluindo(produto)}>

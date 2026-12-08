@@ -1,4 +1,3 @@
-import{ useState } from 'react';
 import { Button, Modal } from 'react-bootstrap';
 
 import './ModalButton.css';
@@ -45,3 +44,5 @@ function ModalButton({
         </>
     )
 }
+
+export default ModalButton

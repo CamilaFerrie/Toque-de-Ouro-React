@@ -1,62 +1,9 @@
-*{
-    margin: 0%;
-    padding: 0%;
-    text-decoration: none;
-}
-
-::selection {
-  background-color: #B86B4B;
-  color: #ffffff;
-}
-
-:root{
-    --font-primaria: "Newsreader";
-    --font-secundaria: "DM Sans";
-}
-
-h1{
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: 1px;
-    overflow: hidden;
-}
-
-body{
-    background-color: #F5EFE7;
-}
-
-/* ---------------CABEÇARIO-------------- */
-header{
-    background-color: #D7DFCC;
-    height: 120px;
-    display: flex;
-    align-items: center;
-}
-
-.logo img{
-    width: 350px;
-    height: 100px;
-    object-fit: cover;
-    object-position: center;
-}
-
-.container{
-    width: 95%;
-    max-width: 1300px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
 /* -------------PRODUTO------------ */   
 
 section{
     padding: 80px 0;
     margin: 0 auto;
     width: 95%;
-    max-width: 1300px;
 }
 
 .caixa{
@@ -69,7 +16,7 @@ section{
 }
 
 
-.box_texto p{
+.det p{
     margin-bottom: 40px;
     font-family: var(--font-secundaria);
     font-size: 20px;
@@ -195,59 +142,4 @@ h2{
     color: #C79E53;
     width: 30px;
     margin-bottom: 20px;
-}
-
-
-
-
-/* -----------RODAPÉ------------- */
-
-footer{
-    background-color: #D7DFCC;
-    height: 10%;
-    display: flex;
-}
-
-.logo_footer{
-    width: 350px;
-    height: 100px;
-    object-fit: cover;
-    object-position: center;
-}
-
-.conteudo_footer{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.footer_rodape{
-    width: 95%;
-    max-width: 1300px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.redes_sociais ul{
-    display: flex;
-    justify-content: space-around;
-    gap: 15px;
-}
-
-.redes_sociais svg{
-    color: #C79E53;
-    width: 50px;
-    transition-duration: 0.3s;
-}
-
-.redes_sociais svg:hover{
-    color: #C79E53;
-    width: 70px;
-}
-
-footer p{
-    font-family: var(--font-secundaria);
-    color:#454138;
 }

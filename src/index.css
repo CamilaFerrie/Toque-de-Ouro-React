@@ -1,2 +1,49 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    text-decoration: none;
+}
 
 
+::selection {
+    background-color: #B86B4B;
+    color: #ffffff;
+}
+
+
+:root {
+    --font-primaria: "Newsreader";
+    --font-secundaria: "DM Sans";
+}
+
+
+h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 1px;
+    overflow: hidden;
+}
+
+
+body {
+    background-color: #F5EFE7;
+}
+
+a{
+    text-decoration: none;
+}
+
+.icon{
+    color: #C79E53;
+}
+
+div className="input_ativo lf_coluna">
+                                <label htmlFor="ativo">ATIVO</label>
+                                <input
+                                    type="checkbox"
+                                    id="produto-ativo"
+                                    checked={formulario.ativo}
+                                    onChange={evento => setFormulario({...formulario, ativo: evento.target.checked})}
+                                />
+                            </div>

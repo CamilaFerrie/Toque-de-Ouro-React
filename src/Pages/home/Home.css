@@ -1,36 +1,8 @@
-*{
-    margin: 0%;
-    padding: 0%;
-    text-decoration:;
-}
-
-::selection {
-  background-color: #B86B4B;
-  color: #ffffff;
-}
-
-:root{
-    --font-primaria: "Newsreader";
-    --font-secundaria: "DM Sans";
-}
-
-h1{
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    margin: 1px;
-    overflow: hidden;
-}
-
-body{
-    background-color: #F5EFE7;
-}
-
 .home_banner{
     background-image: linear-gradient(to right, 
     rgba(0, 0, 0, 0.75) 0%, 
     rgba(0, 0, 0, 0.3) 50%, 
-    rgba(0, 0, 0, 0.05) 100%), url(../../assets/img/fundo.jpg);
+    rgba(0, 0, 0, 0.05) 100%), url(../../assets/img/Banner.png);
     background-size: cover;       /* Faz a imagem cobrir toda a área sem distorcer */
     background-position: center;  /* Mantém o centro da imagem sempre visível */
     background-repeat: no-repeat; /* Impede que a imagem fique se repetindo */
@@ -47,7 +19,7 @@ body{
     padding: 120px 0 0 0;
 }    
 
-.box_texto{
+.box_texto_home{
     max-width: 600px;
 }
 
@@ -71,7 +43,7 @@ body{
     letter-spacing: 2px;
 }
 
-.box_texto p{
+.banner {
     margin-bottom: 40px;
     font-family: var(--font-secundaria);
     font-size: 20px;
@@ -79,7 +51,7 @@ body{
     font-style: italic;
 }
 
-.box_texto a{
+.a_home {
     color: #ffffff;
     font-weight: 500;
     letter-spacing: 3px;
@@ -87,25 +59,68 @@ body{
     transition: color 0.3s; /* Deixa a mudança de cor suave */
 }
 
-.botao:hover a{
-    color: #C79E53;
+.botao_home:hover a{
+  color: #C79E53;
 }
 
-.botao{
-    background-color: #C79E53;
-    border-radius: 5px;
-    padding: 15px 30px;
-    width: 120px;
-    cursor: pointer;         /* Muda o cursor para a "mãozinha" */
-    transition: background-color 0.3s, border-color 0.3s; 
-    border: none;
-    border: 2px solid transparent; /* Uma borda transparente do mesmo tamanho para o botão não "vibrar" */
+.botao_home{
+  background-color: #C79E53;
+  border-radius: 5px;
+  padding: 15px 30px;
+  width: 120px;
+  cursor: pointer;         /* Muda o cursor para a "mãozinha" */
+  transition: background-color 0.3s, border-color 0.3s; 
+  border: none;
+  border: 2px solid transparent; /* Uma borda transparente do mesmo tamanho para o botão não "vibrar" */
 }
 
-.botao:hover {
+.botao_home :hover {
   background-color: #F5F5F5; /* Cor de fundo ao passar o mouse */
   border-color: #C79E53;
   
+}
+
+
+/* ------------Produtos----------- */
+
+.link_produtos{
+  margin-bottom: 100px;
+}
+
+.link_home{
+    font-family: "DM Sans";
+    font-size: 40px;
+    font-family: var(--font-primaria);
+    font-weight: 600;
+    color: #454138;
+    
+}
+
+.link_produtos svg {
+    width: 20px;
+
+    /* Define o tempo e a suavidade do movimento (0.3 segundos) */
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.link_produtos>div:hover svg {
+    /* Move o SVG levemente 5 pixels para a direita */
+    transform: translateX(10px);
+}
+
+.link_produtos div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.link_produtos hr {
+    max-width: 380px;
+    width: 100%;
+    margin: 0 auto;
 }
     
 
@@ -176,7 +191,7 @@ h2{
     color: #454138;
 }
 
-.titulo{
+.titulo_home{
     display:flex;
     align-items: center;
     justify-content:center;
@@ -236,60 +251,6 @@ h2{
     border-radius: 10px;
 }
 
-
-    
-/* -----------RODAPÉ------------- */
-
-footer{
-    background-color: #D7DFCC;
-    height: 10%;
-    display: flex;
-}
-
-.logo_footer{
-    width: 350px;
-    height: 100px;
-    object-fit: cover;
-    object-position: center;
-}
-
-.conteudo_footer{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.footer_rodape{
-    width: 95%;
-    max-width: 1300px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.redes_sociais ul{
-    display: flex;
-    justify-content: space-around;
-    gap: 15px;
-}
-
-.redes_sociais svg{
-    color: #C79E53;
-    width: 50px;
-    transition-duration: 0.3s;
-}
-
-.redes_sociais svg:hover{
-    color: #C79E53;
-    width: 70px;
-}
-
-footer p{
-    font-family: var(--font-secundaria);
-    color:#454138;
-}
-
 /* ------------MÉDIA------------- */
 
 @media screen and (max-width:870px) {
@@ -302,7 +263,7 @@ footer p{
     padding: 40px 0 0 0;
    }
 
-   .box_texto{
+   .box_texto_home{
     display: flex;
     flex-direction: column;
    }
@@ -318,7 +279,7 @@ footer p{
     width: 260px;
    }
 
-   .box_texto p{
+   .box_texto_home p{
     font-size: 7px;
     width: 260px;
     margin-bottom: 10px;

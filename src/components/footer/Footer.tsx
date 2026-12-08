@@ -7,7 +7,7 @@ function Footer() {
     <footer>
       <div className="footer_rodape">
 
-        <Link to={'logo_footer_container'}>
+        <Link to={'/login'}>
           <img className="logo_footer" src={logo} alt="Logo escrito Toque de Ouro" />
         </Link>
 
