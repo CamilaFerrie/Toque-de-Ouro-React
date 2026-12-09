@@ -151,7 +151,7 @@ label{
 }
 
 
-form input[type="text"]{
+.input_adm[type="text"]{
     width: 100%;
     margin-top: 6px;
     padding: 6px 0;
@@ -167,13 +167,13 @@ form input[type="text"]{
 }
 
 
-form input[type="text"]::placeholder{
+.input_adm[type="text"]::placeholder{
     color: #454138;
     opacity: 0.55;
 }
 
 
-form input[type="text"]:focus{
+.input_adm[type="text"]:focus{
     border-bottom-color: #C79E53;
 }
 
@@ -213,7 +213,7 @@ form textarea:focus{
 
 
 /* Botão igual ao botão ORÇAMENTO do banner */
-form input[type="button"]{
+.input_adm[type="button"]{
     margin-top: 70px;
     padding: 15px 30px;
     background-color: #C79E53;
@@ -229,7 +229,7 @@ form input[type="button"]{
 }
 
 
-form input[type="button"]:hover{
+.input_adm[type="button"]:hover{
     background-color: #F5F5F5;
     border-color: #C79E53;
     color: #C79E53;

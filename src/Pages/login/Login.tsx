@@ -33,9 +33,10 @@ function Login() {
                     <div className="form_container">
                         <h2>Login</h2>
 
-                        <form action="#">
+                        <form onSubmit={logar}>
                             <div className="form_email">
                                 <input
+                                 className='input_login'
                                  type="text"
                                  id='email'
                                  placeholder='Email'
@@ -47,15 +48,18 @@ function Login() {
 
                             <div className="form_email">
                                 <input
+                                 className='input_login'
                                  type="password"
                                  id="senha"
                                  placeholder='Senha'
-                                 
+                                 onChange={evento => setSenha (evento.target.value)}
                                  required 
                                 />
                             </div>
+                            <div className='button_login'>
+                              <button  className='button_login' type="submit">Login</button>
+                            </div>
 
-                            <button type="submit">Login</button>
                         </form>
                     </div>
                 </section>

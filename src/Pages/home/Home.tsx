@@ -26,13 +26,9 @@ function Home() {
                     <div className="link_produtos">
                         <div>
                             <Link className='link_home'to="/produtos">PRODUTOS</Link>
-                            <svg xmlns="http://www.w3.org/2000/svg"
-                                viewBox="0 0 640 640">
-                                <path
-                                    d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z" />
-                            </svg>
+                            <svg xmlns="http://www.w3.org/2000/svg"  id="arrow"><path fill-rule="evenodd" d="M.366 19.708c.405.39 1.06.39 1.464 0l8.563-8.264a1.95 1.95 0 0 0 0-2.827L1.768.292A1.063 1.063 0 0 0 .314.282a.976.976 0 0 0-.011 1.425l7.894 7.617a.975.975 0 0 1 0 1.414L.366 18.295a.974.974 0 0 0 0 1.413" fill="#C79E53"></path></svg>
                         </div>
-                        <hr />
+                        <hr/>
                     </div>
                     <div className="categorias_nav">
                         <nav className="categorias">
@@ -57,7 +53,7 @@ function Home() {
 
                             <ul className="cachepos">
                                 <li>
-                                    <a href="">
+                                    <a className='a_categorias_home' href="">
                                         <div className="cor">
                                             <svg width="200" height="200" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <rect width="300" height="300" fill="url(#pattern0_285_10)" />
@@ -76,7 +72,7 @@ function Home() {
 
                             <ul className="decoracoes">
                                 <li>
-                                    <a href="">
+                                    <a className='a_categorias_home' href="">
                                         <div className="cor">
                                             <svg width="200" height="200" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <rect width="300" height="300" fill="url(#pattern0_285_12)" />
@@ -95,7 +91,7 @@ function Home() {
 
                             <ul className="casa">
                                 <li>
-                                    <a href="#CASA">
+                                    <a className='a_categorias_home' href="#CASA">
                                         <div className="cor">
                                             <svg width="200" height="200" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <rect width="300" height="300" fill="url(#pattern0_285_11)" />

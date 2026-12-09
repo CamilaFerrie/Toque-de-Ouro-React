@@ -288,8 +288,8 @@ h2 {
 
 .catalogo h2 {
     font-family: var(--font-primaria);
-    font-size: 40px;
-    font-weight: 400;
+    font-size: 50px;
+    font-weight: 600;
     color: #454138;
     margin-bottom: 12px;
 }

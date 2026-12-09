@@ -57,8 +57,13 @@ function DetProduto() {
                         <img className="img_prod_mobile" src={imagem} alt={produto.nome} />
                         <div className="box_texto">
                             <p className='det'>Descrição do produto.</p>
-                            <p className='det'>Preço: R$ 00,00</p>
-                            <button>Comprar</button>
+                            <p className='det'>Preço: R$ 00,00
+                                <span>{produto.preco.toLocaleString
+                                  ('pt-BR', {style: 'currency',
+                                    currency: 'BRL' })}
+                                </span>
+                            </p>
+                            <button className='button_produto' href={`https://wa.me/551142252001?text=${encodeURIComponent(`Olá, gostaria de encomendar ${produto.nome}`)}!`} target="blank">Comprar</button>
                         </div>
                     </div>
                 </div>

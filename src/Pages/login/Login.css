@@ -27,9 +27,7 @@
   background: rgba(69, 65, 56, 0.75);
 }
 
-.form_container p, a{
-  margin: 10px 39px 10px;
-}
+
 
 .form_container h2{
   color: #fff;
@@ -48,7 +46,7 @@ form .form_email{
   margin-bottom: 16px;
 }
 
-.form_email input{
+.input_login{
   height: 100%;
   width: 91%;
   background: #454138;
@@ -60,8 +58,8 @@ form .form_email{
   padding: 0 20px;
 }
 
-.form_email input:focus + label,
-.form_email input:valid + label {
+.input_login:focus + label,
+.input_login:valid + label {
   opacity: 0;
 }
 
@@ -76,39 +74,20 @@ form .form_email{
   transition: all 0.1s ease;
 }
 
-.form_email input:is(:focus, :valid) ~ label {
+.input_login:is(:focus, :valid) ~ label {
   font-size: 0.75rem;
   transform: translateY(-130%);
 }
 
-form button {
-  width: 100%;
-  padding: 16px 0;
-  font-size: 1rem;
-  background: #E5C271;
-  color: #fff;
-  font-weight: 500;
-  border-radius: 5px;
-  border: none;
-  outline: none;
+.button_login {
   margin: 25px 0 10px;
   cursor: pointer;
   transition: color 0.3s;
 }
 
-form button:hover {
+.button_login:hover {
   background: #C79E53;
 }
-
-.cadastrar{
-  color: #fff;
- 
-}
-
-.cadastrar:hover{
-  color: #B86B4B;
-}
-
 
 /* ----------------------MÉDIA----------------------------- */
 @media screen and (max-width:768px) {
