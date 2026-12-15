@@ -1,0 +1,238 @@
+/* -------------FUNDO------------ */
+
+.login{
+    background-image: linear-gradient(to right, 
+    rgba(0, 0, 0, 0.75) 0%, 
+    rgba(0, 0, 0, 0.3) 50%, 
+    rgba(0, 0, 0, 0.05) 100%), url("../../assets//img/fundo.jpg");
+    background-size: cover;     
+    background-position: center;  
+    background-repeat: no-repeat; 
+    width: 100%;
+    min-height: 80vh;             
+}
+
+
+/* ------------LOGIN----------- */
+
+
+.form_container{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  border-radius: 5px;
+  padding: 70px;
+  width: 450px;
+  transform: translate(-50%, -50%);
+  background: rgba(69, 65, 56, 0.75);
+}
+
+
+
+.form_container h2{
+  color: #fff;
+  font-size: 36px;
+  font-weight: 600;
+  font-family: var(--font-primaria);
+}
+
+.form_container form{
+  margin: 25px 0 0;
+}
+
+form .form_email{
+  height: 50px;
+  position: relative;
+  margin-bottom: 16px;
+  width: 310px;
+}
+
+.input_login{
+  height: 100%;
+  width: 91%;
+  background: #454138;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0 20px;
+}
+
+.input_login:focus + label,
+.input_login:valid + label {
+  opacity: 0;
+}
+
+.form_email label {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  pointer-events: none;
+  color: #8c8c8c;
+  transition: all 0.1s ease;
+}
+
+.input_login:is(:focus, :valid) ~ label {
+  font-size: 0.75rem;
+  transform: translateY(-130%);
+}
+
+
+
+
+
+/* ----------------------MÉDIA----------------------------- */
+@media screen and (max-width:768px) {
+  .form_container{
+    background: none;
+    padding: none;
+    width: 200px;
+  }
+
+  .form_container h2{
+    color: #454138;
+  }
+
+  main{
+    background-image: none;
+    background-color: #D7DFCC;
+  }
+
+  .footer_rodape{
+    display: flex;
+    flex-direction: column;
+    
+  }
+
+  .logo_footer, .logo img{
+    width: 200px;
+  } 
+
+}
+
+
+
+/* Botão Login — mesmo visual do ORÇAMENTO da Home */
+.login_botao_wrap {
+  margin: 25px 0 10px;
+}
+
+.login_botao_submit {
+  background-color: #C79E53;
+  border-radius: 5px;
+  padding: 10px 30px;
+  width: 100%;
+  max-width: 183px;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  border: 2px solid transparent;
+  color: #ffffff;
+  font-weight: 500;
+  letter-spacing: 3px;
+  font-family: var(--font-secundaria);
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.login_botao_submit:hover:not(:disabled) {
+  background-color: #F5F5F5;
+  border-color: #C79E53;
+  color: #C79E53;
+}
+
+.login_botao_submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login_erro {
+  color: #ffb4b4;
+  font-family: var(--font-secundaria);
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+/* Input email/senha: manter cor de fundo no focus e no autofill (evitar cinza do browser) */
+.input_login {
+  height: 100%;
+  width: 91%;
+  background: #454138 !important;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  color: #fff !important;
+  font-size: 1rem;
+  padding: 0 20px;
+  box-shadow: none !important;
+  -webkit-text-fill-color: #fff !important;
+  caret-color: #fff;
+}
+
+.input_login:focus {
+  background: #454138 !important;
+  color: #fff !important;
+  outline: none;
+  box-shadow: none !important;
+}
+
+.input_login:-webkit-autofill,
+.input_login:-webkit-autofill:hover,
+.input_login:-webkit-autofill:focus,
+.input_login:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px #454138 inset !important;
+  box-shadow: 0 0 0 1000px #454138 inset !important;
+  -webkit-text-fill-color: #fff !important;
+  caret-color: #fff;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+
+@media screen and (max-width: 768px) {
+  .form_container {
+    width: 90%;
+    max-width: 400px;
+    padding: 40px 24px;
+    position: relative;
+    left: auto;
+    top: auto;
+    transform: none;
+    margin: 60px auto;
+  }
+  .login {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .form_container {
+    padding: 28px 16px;
+    width: 94%;
+  }
+  .form_container h2 {
+    font-size: 28px;
+  }
+  .input_login {
+    width: 100%;
+  }
+  .login_botao_submit {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .form_container h2 {
+    font-size: 22px;
+  }
+  .login_botao_submit {
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    padding: 12px 16px;
+  }
+}

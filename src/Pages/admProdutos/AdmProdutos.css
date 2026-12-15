@@ -1,0 +1,526 @@
+/* ==========================================================
+   CADASTRO E LISTA DE PRODUTOS
+   ========================================================== */
+
+
+main{
+    width: 100%;
+}
+
+
+.login,
+.lista_produtos{
+    padding: 100px 0 40px;
+}
+
+
+/* ---------- Título do cadastro ---------- */
+.cad_container,
+.box_h2,
+.linha,
+.linha2{
+    display: flex;
+    justify-content: center;
+}
+
+
+.box_h2{
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+.cad_container h2,
+.box_lista h2{
+    text-align: center;
+    margin-bottom: 0;
+    line-height: 1.1;
+}
+
+
+.linha2{
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+
+/* ---------- Formulário ---------- */
+form{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.inputs_forms{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+
+.form_coluna1,
+.linha_form,
+.lf_coluna{
+    width: 100%;
+}
+
+.lf_coluna label{
+    margin-bottom: 5px;
+}
+
+
+.lf_coluna{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+
+/* Categorias à esquerda, imagem à direita */
+.juncao{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+}
+
+
+.input_cat{
+    flex: 0 0 62%;
+    width: 62%;
+}
+
+
+.linha_form:not(.juncao) .input_cat{
+    flex: 1;
+    width: 100%;
+}
+
+
+.inputs_img{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+/* Texto "IMAGEM" criado só por CSS (sem mexer no HTML) */
+.inputs_img::before{
+    content: "IMAGEM";
+    font-family: var(--font-secundaria);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #454138;
+}
+
+
+.inputs_img label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 22px;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+
+/* Ícone na orientação original (apontando para baixo) */
+.inputs_img svg{
+    width: 16px;
+    height: 16px;
+    display: block;
+    transform: rotate(0deg);
+}
+
+
+.inputs_img input[type="file"]{
+    display: none;
+}
+
+
+label{
+    font-family: var(--font-secundaria);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #454138;
+}
+
+
+.input_adm[type="text"]{
+    width: 100%;
+    margin-top: 6px;
+    padding: 6px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    border-radius: 0;
+    outline: none;
+    font-family: var(--font-primaria);
+    font-size: 13px;
+    color: #454138;
+    transition: border-color 0.3s;
+}
+
+
+.input_adm[type="text"]::placeholder{
+    color: #454138;
+    opacity: 0.55;
+}
+
+
+.input_adm[type="text"]:focus{
+    border-bottom-color: #C79E53;
+}
+
+
+/* Descrição curta e longa: texto multilinha, igual ao exemplo */
+form textarea{
+    display: block;
+    width: 100%;
+    height: auto;
+    field-sizing: content;
+    overflow: hidden;
+    margin-top: 6px;
+    padding: 6px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    border-radius: 0;
+    outline: none;
+    resize: none;
+    font-family: var(--font-primaria);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #454138;
+    transition: border-color 0.3s;
+}
+
+
+form textarea::placeholder{
+    color: #454138;
+    opacity: 0.55;
+}
+
+
+form textarea:focus{
+    border-bottom-color: #C79E53;
+}
+
+
+/* Botão igual ao botão ORÇAMENTO do banner */
+.input_adm[type="button"]{
+    margin-top: 70px;
+    padding: 15px 30px;
+    background-color: #C79E53;
+    color: #fff;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-family: var(--font-secundaria);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+
+.input_adm[type="button"]:hover{
+    background-color: #F5F5F5;
+    border-color: #C79E53;
+    color: #C79E53;
+}
+
+
+/* ---------- Lista ---------- */
+.lista_container{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+table{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+
+th,
+td{
+    padding: 6px 4px;
+    text-align: left;
+    vertical-align: middle;
+    font-family: var(--font-secundaria);
+    color: #454138;
+}
+
+
+th{
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: #000;
+    border-bottom: 1px solid #000;
+}
+
+
+td{
+    font-size: 14px;
+    color: #9a9a9a;
+    border-bottom: 1px solid #000;
+}
+
+
+th:last-child,
+td:last-child{
+    width: 80px;
+    text-align: center;
+}
+
+
+td svg{
+    width: 26px;
+    height: 26px;
+    fill: #C8102E;
+    cursor: pointer;
+    transition: fill 0.3s;
+}
+
+
+td svg:hover{
+    fill: #8f0a20;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1000px){
+    header .container{ display: flex; }
+}
+
+
+@media (max-width: 700px){
+    h2{ font-size: 30px; }
+    header .container{ gap: 20px; flex-wrap: wrap; }
+    .busca{ width: 140px; }
+    .busca input{ font-size: 14px; }
+    th, td{ padding: 6px 3px; font-size: 11px; }
+    .juncao{ flex-wrap: wrap; }
+    th:last-child, td:last-child{ width: 50px; }
+    .footer_rodape{ flex-direction: column; gap: 10px; }
+    footer{ height: auto; padding: 20px 0; }
+}
+
+/* ---- Nome e Preço: mesmo visual da descrição curta ---- */
+.input_adm[type="text"],
+.input_adm[type="number"] {
+    width: 100%;
+    margin-top: 6px;
+    padding: 6px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #000;
+    border-radius: 0;
+    outline: none;
+    font-family: var(--font-primaria);
+    font-size: 13px;
+    color: #454138;
+    transition: border-color 0.3s;
+    /* remove spinners do number */
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.input_adm[type="number"]::-webkit-outer-spin-button,
+.input_adm[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.input_adm[type="text"]::placeholder,
+.input_adm[type="number"]::placeholder {
+    color: #454138;
+    opacity: 0.55;
+}
+
+.input_adm[type="text"]:focus,
+.input_adm[type="number"]:focus {
+    border-bottom-color: #C79E53;
+}
+
+/* Botão Salvar — igual ORÇAMENTO da Home */
+.adm_botao_salvar {
+    margin-top: 40px;
+    padding: 15px 30px;
+    background-color: #C79E53;
+    color: #fff;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    font-family: var(--font-secundaria);
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+    text-transform: uppercase;
+}
+
+.adm_botao_salvar:hover:not(:disabled) {
+    background-color: #F5F5F5;
+    border-color: #C79E53;
+    color: #C79E53;
+}
+
+.adm_botao_salvar:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Ações da lista: deletar + ativo */
+.adm_acoes_produto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.adm_botao_deletar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 1px solid #c9bfb0;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
+}
+
+.adm_botao_deletar svg {
+    width: 20px;
+    height: 20px;
+    fill: #8a4b3a;
+}
+
+.adm_botao_deletar:hover {
+    background: #f8e9e4;
+    border-color: #8a4b3a;
+    transform: translateY(-1px);
+}
+
+.adm_ativo_wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.adm_ativo_label {
+    font-family: var(--font-secundaria);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #454138;
+    line-height: 1;
+}
+
+.adm_ativo_checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #C79E53;
+    cursor: pointer;
+}
+
+
+/* Espaço do título em relação ao cabeçalho */
+.cadastro {
+  padding-top: 48px;
+}
+
+.cad_container {
+  margin-top: 24px;
+}
+
+.box_h2 {
+  margin-top: 12px;
+}
+
+@media screen and (max-width: 768px) {
+  .cadastro {
+    padding-top: 32px;
+  }
+  form {
+    width: 94%;
+    max-width: 100%;
+  }
+  .juncao {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .input_cat {
+    flex: 1;
+    width: 100%;
+  }
+  table {
+    font-size: 13px;
+  }
+  .adm_botao_salvar {
+    width: 100%;
+    max-width: 280px;
+    letter-spacing: 2px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .cad_container h2,
+  .box_lista h2 {
+    font-size: 1.25rem;
+  }
+  table thead {
+    display: none;
+  }
+  table tr {
+    display: block;
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    background: #fff;
+  }
+  table td {
+    display: block;
+    text-align: left;
+    padding: 4px 0;
+  }
+  table td::before {
+    content: attr(data-cell) ": ";
+    font-weight: 600;
+    font-size: 11px;
+    color: #8a8378;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .cad_container h2 {
+    font-size: 1.05rem;
+  }
+  .adm_botao_salvar {
+    letter-spacing: 1px;
+    font-size: 12px;
+    padding: 12px 16px;
+  }
+}
